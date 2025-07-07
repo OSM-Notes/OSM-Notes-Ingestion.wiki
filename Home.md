@@ -67,23 +67,6 @@ select extract(year from closed_at), count(1) from notes group by extract(year f
 | 2024  | 1,174,167 |
 | 2025  | 622,562 |
 
-%%{init: {"theme": "default"}}%%
-bar
-    title Extracciones por año
-    "2013" : 183123
-    "2014" : 411144
-    "2015" : 425191
-    "2016" : 651623
-    "2017" : 898260
-    "2018" : 807753
-    "2019" : 872567
-    "2020" : 927146
-    "2021" : 1066706
-    "2022" : 1093306
-    "2023" : 1260139
-    "2024" : 1174167
-    "2025" : 622562
-
 ```
 select extract(year from created_at), count(1) from note_comments group by extract(year from created_at) order by extract(year from created_at);
 ```
