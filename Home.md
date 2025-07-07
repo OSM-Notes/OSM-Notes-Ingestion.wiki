@@ -7,7 +7,7 @@ Here, you can find the documentation of many components or decisions made during
 Bigger than 1 MB.
 
 * https://www.openstreetmap.org/note/156572 - https://api.openstreetmap.org/api/0.6/notes/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
-  * Nota muy grande en contenido, además de ser una XML.
+  * Nota muy grande en contenido, además de ser una XML - 176364.
 * https://www.openstreetmap.org/note/393437 - https://api.openstreetmap.org/api/0.6/notes/393437
   * 7o. comentario muy largo - 1359375.
 * https://api.openstreetmap.org/api/0.6/notes/138321
