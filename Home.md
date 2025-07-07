@@ -4,6 +4,8 @@ Here, you can find the documentation of many components or decisions made during
 
 # Very long OSM notes
 
+Bigger than 1 MB.
+
 * https://www.openstreetmap.org/note/156572 - https://api.openstreetmap.org/api/0.6/notes/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
   * Nota muy grande en contenido, además de ser una XML.
 * https://www.openstreetmap.org/note/393437 - https://api.openstreetmap.org/api/0.6/notes/393437
