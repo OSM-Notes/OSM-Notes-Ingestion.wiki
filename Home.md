@@ -7,7 +7,7 @@ Here, you can find the documentation of many components or decisions made during
 * https://www.openstreetmap.org/note/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
   * Nota muy grande en contenido, además de ser una XML.
 
-# Reopened twice
+# Reopened consecutive
 
 * https://api.openstreetmap.org/api/0.6/notes/52751
   * 2013-10-05 15:13:48 UTC
