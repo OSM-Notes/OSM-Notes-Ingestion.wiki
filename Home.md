@@ -4,9 +4,22 @@ Here, you can find the documentation of many components or decisions made during
 
 # Very long OSM notes
 
-* https://www.openstreetmap.org/note/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
+* https://www.openstreetmap.org/note/156572 - https://api.openstreetmap.org/api/0.6/notes/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
   * Nota muy grande en contenido, además de ser una XML.
-
+* https://www.openstreetmap.org/note/393437 - https://api.openstreetmap.org/api/0.6/notes/393437
+  * 7o. comentario muy largo - 1359375.
+* https://api.openstreetmap.org/api/0.6/notes/138321
+  * Numero muy largo - 1998184.
+* https://api.openstreetmap.org/api/0.6/notes/393440
+  * 12o. comentario muy largo - 1903125.
+* https://api.openstreetmap.org/api/0.6/notes/1322305
+  * Muchos caracteres repetidos - 1646569.
+* https://api.openstreetmap.org/api/0.6/notes/1325509
+  * Muchos caracteres repetidos - 1440001.
+* https://api.openstreetmap.org/api/0.6/notes/1326379
+  * Muchos caracteres repetidos - 1440001.
+* https://api.openstreetmap.org/api/0.6/notes/1327839
+  * Muchos caracteres repetidos - 1426001.
 # Reopened consecutive
 
 * https://api.openstreetmap.org/api/0.6/notes/52751
