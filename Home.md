@@ -6,8 +6,6 @@ Here, you can find the documentation of many components or decisions made during
 
 Bigger than 1 MB.
 
-* https://www.openstreetmap.org/note/156572 - https://api.openstreetmap.org/api/0.6/notes/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
-  * Nota muy grande en contenido, además de ser una XML - 176364.
 * https://www.openstreetmap.org/note/393437 - https://api.openstreetmap.org/api/0.6/notes/393437
   * 7o. comentario muy largo - 1359375.
 * https://api.openstreetmap.org/api/0.6/notes/138321
@@ -22,6 +20,31 @@ Bigger than 1 MB.
   * Muchos caracteres repetidos - 1440001.
 * https://api.openstreetmap.org/api/0.6/notes/1327839
   * Muchos caracteres repetidos - 1426001.
+
+```
+select length(body), note_id, sequence_action from note_comments_text order by length(body) desc;
+```
+
+Internal XML with many double quotes:
+
+* https://api.openstreetmap.org/api/0.6/notes/197131
+  * Nota con un HTML dentro - 6922 comillas dobles.
+* https://www.openstreetmap.org/note/156572 - https://api.openstreetmap.org/api/0.6/notes/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
+  * Nota muy grande en contenido, además de ser una XML - 1554 comillas dobles - 176364.
+* https://api.openstreetmap.org/api/0.6/notes/633509
+  * HTML interno - 758 comillas dobles.
+* https://api.openstreetmap.org/api/0.6/notes/233763
+  * GPX interno - 750 comillas dobles.
+
+```
+select (CHAR_LENGTH(body) - CHAR_LENGTH(REPLACE(body, '"', ''))) 
+    / CHAR_LENGTH('"') from note_comments_text order by (CHAR_LENGTH(body) - CHAR_LENGTH(REPLACE(body, '"', ''))) 
+    / CHAR_LENGTH('"') desc;
+notes=# select note_id, (CHAR_LENGTH(body) - CHAR_LENGTH(REPLACE(body, '"', ''))) 
+    / CHAR_LENGTH('"') from note_comments_text order by (CHAR_LENGTH(body) - CHAR_LENGTH(REPLACE(body, '"', ''))) 
+    / CHAR_LENGTH('"') desc;
+```
+
 # Reopened consecutive
 
 * https://api.openstreetmap.org/api/0.6/notes/52751
