@@ -1,3 +1,60 @@
 Welcome to the OSM-Notes-profile wiki!
 
 Here, you can find the documentation of many components or decisions made during the development of this software.
+
+# Very long OSM notes
+
+* https://www.openstreetmap.org/note/156572 - describe una red de infraestructura técnica en Grasse, Francia, probablemente relacionada con telecomunicaciones (SFR/BTS)
+  * Nota muy grande en contenido, además de ser una XML.
+
+# Reopened twice
+
+* https://api.openstreetmap.org/api/0.6/notes/52751
+  * 2013-10-05 15:13:48 UTC
+  * 2013-10-05 15:13:48 UTC
+* https://api.openstreetmap.org/api/0.6/notes/315946
+  * 2018-06-05 06:35:37 UTC
+  * 2018-06-05 06:37:01 UTC
+* https://api.openstreetmap.org/api/0.6/notes/580255
+  * 2018-02-01 07:49:51 UTC
+  * 2018-02-01 07:50:51 UTC
+* https://api.openstreetmap.org/api/0.6/notes/658625
+  * 2018-05-14 14:38:53 UTC
+  * 2018-05-14 14:41:55 UTC
+* https://api.openstreetmap.org/api/0.6/notes/988393
+  * 2018-01-09 16:37:46 UTC
+  * 2018-01-09 16:39:06 UTC
+* https://api.openstreetmap.org/api/0.6/notes/1096079
+  * 2017-12-19 15:56:22 UTC
+  * 2017-12-19 15:57:56 UTC
+* https://api.openstreetmap.org/api/0.6/notes/1099824
+  * 2017-12-19 15:54:17 UTC
+  * 2017-12-19 15:57:56 UTC
+  * 2017-12-19 15:57:56 UTC
+  * 2017-12-19 15:57:57 UTC
+* https://api.openstreetmap.org/api/0.6/notes/1415150
+  * 2018-06-05 12:54:29 UTC
+  * 2018-06-05 12:57:04 UTC
+* https://api.openstreetmap.org/api/0.6/notes/1540155
+  * 2018-09-25 14:19:18 UTC
+  * 2018-09-25 14:20:17 UTC
+  * 2018-09-25 14:20:17 UTC
+* https://api.openstreetmap.org/api/0.6/notes/4204335
+  * 2024-04-22 16:04:48 UTC
+  * 2024-04-22 16:04:48 UTC
+* https://api.openstreetmap.org/api/0.6/notes/4212065
+  * 2024-04-23 18:48:37 UTC
+  * 2024-04-23 18:48:37 UTC
+  * 2024-04-23 18:50:27 UTC
+  * 2024-04-23 18:50:28 UTC
+
+# Open a created note
+
+* https://api.openstreetmap.org/api/0.6/notes/756683
+  * 2020-11-23 14:58:29 UTC
+* https://api.openstreetmap.org/api/0.6/notes/125396
+  * 2024-03-03 07:34:17 UTC
+
+# Empty note
+
+* https://api.openstreetmap.org/api/0.6/notes/756683
