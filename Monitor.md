@@ -2,6 +2,7 @@ Here you can find different ways to monitor the progress of different stages.
 
 # Countries population
 
+```
 DO $$                        
 DECLARE
     counter INT := 1;
@@ -17,3 +18,4 @@ BEGIN
         EXIT WHEN counter > 100;
     END LOOP;
 END $$;
+```
