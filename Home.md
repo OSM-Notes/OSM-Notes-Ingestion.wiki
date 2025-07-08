@@ -342,4 +342,5 @@ Datetimes where there are frequent differences in created_at between notes and c
 * 2025-02-25 06:39:07
 * 2025-04-21 19:24:20
 
-![[osm prometeus](https://prometheus.openstreetmap.org/d/ST-7bi5Gz/api-database?orgId=1&from=2025-04-21T18:00:00.000Z&to=2025-04-21T20:59:59.000Z&timezone=utc&var-instance=$__all&var-master=snap-01&var-slaves=$__all&refresh=1m)](https://github.com/user-attachments/assets/1f844af4-bec3-4af3-b3ba-9357cd61f8bd)
+![image](https://github.com/user-attachments/assets/1f844af4-bec3-4af3-b3ba-9357cd61f8bd)
+https://prometheus.openstreetmap.org/d/ST-7bi5Gz/api-database?orgId=1&from=2025-04-21T18:00:00.000Z&to=2025-04-21T20:59:59.000Z&timezone=utc&var-instance=$__all&var-master=snap-01&var-slaves=$__all&refresh=1m
