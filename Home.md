@@ -313,3 +313,29 @@ notes=# select note_id, (CHAR_LENGTH(body) - CHAR_LENGTH(REPLACE(body, '"', ''))
 4212065
 4267223
 ```
+
+# Difference in created_at between note and opening comment
+
+      84 | [3291195](https://api.openstreetmap.org/api/0.6/notes/3291195) | 2022-07-30 19:15:58 | 2022-07-30 19:17:22
+      65 | [1680216](https://api.openstreetmap.org/api/0.6/notes/1680216) | 2019-02-13 22:28:42 | 2019-02-13 22:29:47
+      61 | [1349475](https://api.openstreetmap.org/api/0.6/notes/1349475) | 2018-04-05 06:31:50 | 2018-04-05 06:32:51
+      30 | [4084111](https://api.openstreetmap.org/api/0.6/notes/4084111) | 2024-01-24 06:49:09 | 2024-01-24 06:49:39
+      30 | [3316160](https://api.openstreetmap.org/api/0.6/notes/3316160) | 2022-08-15 21:26:25 | 2022-08-15 21:26:55
+      30 | [2777295](https://api.openstreetmap.org/api/0.6/notes/2777295) | 2021-07-30 01:46:14 | 2021-07-30 01:46:44
+      24 | [4084109](https://api.openstreetmap.org/api/0.6/notes/4084109) | 2024-01-24 06:00:51 | 2024-01-24 06:01:15
+      23 | [4084106](https://api.openstreetmap.org/api/0.6/notes/4084106) | 2024-01-24 05:21:26 | 2024-01-24 05:21:49
+      20 | [1455554](https://api.openstreetmap.org/api/0.6/notes/1455554) | 2018-07-15 17:10:24 | 2018-07-15 17:10:44
+
+```
+select cast(extract(epoch from (c.created_at - n.created_at)) as integer), n.note_id, n.created_at, c.created_at from notes n join note_comments c on n.note_id = c.note_id where c.event = 'opened' and n.created_at <> c.created_at and extract(epoch from (c.created_at - n.created_at)) <> 1 order by extract(epoch from (c.created_at - n.created_at)) desc;
+```
+
+Datetimes where there are frequent differences in created_at between notes and comments.
+
+* 2024-01-23 05:26:26
+* 2024-01-24 03:12:17
+* 2024-05-21 18:00:00
+* 2024-01-30 17:51:26
+* 2024-05-22 06:09:13
+* 2025-02-25 06:39:07
+* 2025-04-21 19:24:20
