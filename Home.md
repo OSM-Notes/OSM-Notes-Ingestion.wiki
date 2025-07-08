@@ -315,7 +315,7 @@ notes=# select note_id, (CHAR_LENGTH(body) - CHAR_LENGTH(REPLACE(body, '"', ''))
 ```
 
 # Difference in created_at between note and opening comment
-| Comentarios | Nota                                                                 | Creado                | Cerrado               |
+| Seconds | Note id                                                                 | Note created_at                | Comment created_at               |
 |-------------|----------------------------------------------------------------------|------------------------|------------------------|
 | 84          | [3291195](https://api.openstreetmap.org/api/0.6/notes/3291195)      | 2022-07-30 19:15:58    | 2022-07-30 19:17:22    |
 | 65          | [1680216](https://api.openstreetmap.org/api/0.6/notes/1680216)      | 2019-02-13 22:28:42    | 2019-02-13 22:29:47    |
